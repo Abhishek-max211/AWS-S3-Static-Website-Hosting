@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Roamly Travel Co. — thoughtfully planned escapes, unforgettable journeys.">
+  <title>Roamly — Find your somewhere</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Roamly home"><span class="brand-mark">R</span> roamly<span class="brand-dot">.</span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links">
+      <a href="#destinations">Destinations</a>
+      <a href="#experiences">Experiences</a>
+      <a href="#about">About</a>
+      <a class="nav-cta" href="#contact">Plan my trip <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow light">GO BEYOND THE EVERYDAY</p>
+        <h1>Find your<br><em>somewhere.</em></h1>
+        <p class="hero-copy">Thoughtfully planned escapes for curious people. All you need to bring is a little wonder.</p>
+        <a class="button button-light" href="#destinations">Explore destinations <span>→</span></a>
+      </div>
+      <div class="hero-note"><span class="note-line"></span> YOUR NEXT CHAPTER STARTS HERE</div>
+      <div class="hero-count"><strong>01</strong> / 04</div>
+    </section>
+
+    <section class="intro section-wrap" id="about">
+      <div class="intro-label"><span class="tiny-star">✳</span> A DIFFERENT WAY TO GET AWAY</div>
+      <div class="intro-copy">
+        <h2>Less itinerary.<br><em>More living.</em></h2>
+        <p>We believe the best trips leave room for the unexpected. Our local experts shape meaningful journeys around the places, people and little moments you'll remember long after you return.</p>
+      </div>
+    </section>
+
+    <section class="destinations section-wrap" id="destinations">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE WORLD IS WAITING</p><h2>Places to <em>fall for.</em></h2></div>
+        <a class="text-link" href="#contact">Find your escape <span>↗</span></a>
+      </div>
+      <div class="destination-grid">
+        <article class="destination-card destination-large">
+          <img src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?auto=format&fit=crop&w=1200&q=85" alt="Tropical island with turquoise water">
+          <div class="card-overlay"><span class="card-tag">ISLAND TIME</span><h3>Bali, Indonesia</h3><p>Temples, surf & slow mornings</p></div>
+        </article>
+        <article class="destination-card">
+          <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=1000&q=85" alt="Colorful coastal villages in Italy">
+          <div class="card-overlay"><span class="card-tag">LA DOLCE VITA</span><h3>Amalfi, Italy</h3><p>Coastal days & long lunches</p></div>
+        </article>
+        <article class="destination-card">
+          <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1000&q=85" alt="Mountain peaks beneath a blue sky">
+          <div class="card-overlay"><span class="card-tag">WILD & FREE</span><h3>The Himalayas</h3><p>Mountain air & open trails</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="quote-band" id="experiences">
+      <div class="quote-inner">
+        <p class="eyebrow light">TRAVEL, YOUR WAY</p>
+        <h2>Make room for<br><em>the remarkable.</em></h2>
+        <p>Small-group adventures, tailor-made journeys and weekend resets — designed around what moves you.</p>
+        <a class="button button-outline" href="#contact">Let's plan something <span>→</span></a>
+      </div>
+    </section>
+
+    <section class="features section-wrap">
+      <div class="feature"><span class="feature-icon">✳</span><h3>Made for you</h3><p>No copy-paste holidays. Every journey starts with what you love.</p></div>
+      <div class="feature"><span class="feature-icon">⌖</span><h3>Local know-how</h3><p>Thoughtful recommendations from people who know the place.</p></div>
+      <div class="feature"><span class="feature-icon">♡</span><h3>Travel with care</h3><p>More meaningful connections, with a lighter footprint.</p></div>
+    </section>
+
+    <section class="contact section-wrap" id="contact">
+      <div class="contact-copy"><p class="eyebrow">YOUR STORY, YOUR ROUTE</p><h2>Where to<br><em>next?</em></h2><p>Tell us what you're dreaming of. We'll help turn it into a journey worth remembering.</p></div>
+      <form class="contact-form" id="trip-form">
+        <label>Your name<input name="name" type="text" placeholder="How should we call you?" required></label>
+        <label>Email address<input name="email" type="email" placeholder="you@example.com" required></label>
+        <label>Where would you love to go?<input name="destination" type="text" placeholder="A place on your mind..." required></label>
+        <label>What kind of trip?
+          <select name="tripType"><option>I'm open to ideas</option><option>Relax & recharge</option><option>Adventure & outdoors</option><option>Culture & food</option><option>Romantic escape</option></select>
+        </label>
+        <button class="button button-dark" type="submit">Send trip enquiry <span>→</span></button>
+        <p class="form-note" id="form-note">Demo form — no enquiry is sent from this sample website.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand brand-footer" href="#home"><span class="brand-mark">R</span> roamly<span class="brand-dot">.</span></a>
+    <p>Go gently. Go often. Go somewhere.</p>
+    <span>© 2026 Roamly Travel Co. Sample portfolio website.</span>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
